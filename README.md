@@ -8,6 +8,7 @@ A placa original foi removida e substituída por um módulo amplificador **MAX98
 
 - ESP32
 - MAX98357A (I2S)
+- Módulo de Som
 
 ## Mais informações
 
